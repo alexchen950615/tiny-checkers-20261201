@@ -41,7 +41,7 @@ def e(b,s):
    elif p==-1:v=100+(7-r)*6+t*3+(4 if r==7 else 0)
    else:v=175+(3-abs(r-3 if p==2 else 4-r))*2+t*2
    m+=v if p>0 else -v
- return (m+m*(24-n)//40)*s
+ return (m+int(m*(24-n)/40))*s
 def f(b,m,s):
  i=m[0];p=b[i];b[i]=0;v=[(i,p)]
  for x,y in zip(m,m[1:]):
@@ -111,7 +111,7 @@ def x(b,s,d,a,t,pl):
 def h(b,s,pl):
  mv=g(b,s)
  if len(mv)==1:return mv[0]
- np=32-b.count(0);D[0]=(6000 if np>14 else 12000 if np>9 else 24000)//(3 if pl>150 else 2 if pl>100 else 1)
+ np=32-b.count(0);D[0]=(9000 if np>14 else 18000 if np>9 else 36000)//(3 if pl>150 else 2 if pl>100 else 1)
  om=mv;bm=mv[0]
  for d in range(1,13):
   try:
