@@ -111,7 +111,7 @@ def x(b,s,d,a,t,pl):
 def h(b,s,pl):
  mv=g(b,s)
  if len(mv)==1:return mv[0]
- np=32-b.count(0);D[0]=(9000 if np>14 else 18000 if np>9 else 36000)//(3 if pl>150 else 2 if pl>100 else 1)
+ np=32-b.count(0);D[0]=(8000 if np>14 else 16000 if np>9 else 32000)//(3 if pl>150 else 2 if pl>100 else 1)
  om=mv;bm=mv[0]
  for d in range(1,13):
   try:
